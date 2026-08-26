@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "name": "linkedin-yogesh",
+  "display_name": "LinkedIn Yogesh — Human-First Outreach Intelligence OS",
+  "version": "0.2.0",
+  "status": "draft_generation_and_decision_support",
+  "repository": "https://github.com/vdnthtml/linkedin-yogesh",
+  "runtime": {
+    "language": "python",
+    "python": ">=3.10",
+    "third_party_runtime_dependencies": [],
+    "cli": "outreach-os",
+    "module": "linkedin_outreach_os.cli"
+  },
+  "components": [
+    {
+      "id": "outreach-campaign-architect",
+      "type": "codex_skill",
+      "path": "skills/outreach-campaign-architect",
+      "responsibility": "Campaign contracts, motion classification, scoring, segmentation, research routing, angle portfolios, experiments, and approvals"
+    },
+    {
+      "id": "hyper-specific-dm",
+      "type": "codex_skill",
+      "path": "skills/hyper-specific-dm",
+      "responsibility": "Evidence-backed human-first DMs, angle selection, reply routing, commercial bridges, and quality gates"
+    },
+    {
+      "id": "linkedin-content-magnet",
+      "type": "codex_skill",
+      "path": "skills/linkedin-content-magnet",
+      "responsibility": "Human LinkedIn content, narrative hooks, lead magnets, giveaway packaging, and comment-to-DM bridges"
+    },
+    {
+      "id": "outreach-os",
+      "type": "python_cli",
+      "path": "src/linkedin_outreach_os/cli.py",
+      "responsibility": "Deterministic batch initialization, validation, append-only outcomes, and learning reports"
+    }
+  ],
+  "capabilities": [
+    "campaign_contracts",
+    "intent_and_motion_classification",
+    "profile_scoring_and_segmentation",
+    "research_dossier_validation",
+    "conversation_first_angle_portfolios",
+    "evidence_backed_message_validation",
+    "reply_routing",
+    "lead_magnet_and_content_systems",
+    "append_only_outcome_logging",
+    "uncertainty_aware_learning_recommendations"
+  ],
+  "first_touch_policies": ["conversation_first", "direct_offer"],
+  "authority": {
+    "allowed_without_external_effect": [
+      "research_public_sources",
+      "normalize_profile_batches",
+      "score_and_segment",
+      "draft_messages_and_content",
+      "validate_evidence_and_copy",
+      "prepare_review_packets",
+      "propose_versioned_changes"
+    ],
+    "requires_explicit_human_approval": [
+      "send_dm",
+      "send_email",
+      "connection_request",
+      "comment_or_post",
+      "activate_automation",
+      "schedule_or_book",
+      "mutate_external_crm"
+    ],
+    "prohibited": [
+      "fabricated_personalization",
+      "sensitive_trait_targeting",
+      "silent_prompt_mutation",
+      "credential_or_cookie_export",
+      "unsupported_performance_claims"
+    ]
+  },
+  "data_contracts": {
+    "campaign": "docs/SCHEMAS.md#campaign-json",
+    "profiles": "docs/SCHEMAS.md#profile-csv",
+    "research_dossier": "docs/SCHEMAS.md#research-dossier",
+    "conversation_first_portfolio": "docs/SCHEMAS.md#conversation-first-angle-portfolio",
+    "message_bundle": "docs/SCHEMAS.md#message-bundle",
+    "outcome_event": "docs/SCHEMAS.md#outcome-event"
+  },
+  "source_corpus": {
+    "supplied_text_sources": 12,
+    "supplied_conversation_screenshots": 74,
+    "raw_source_assets_in_repository": false,
+    "provenance_ledger": "docs/SOURCE_LEDGER.md"
+  },
+  "privacy": {
+    "private_prospect_data_in_repository": false,
+    "authenticated_browser_state_in_repository": false,
+    "credentials_in_repository": false,
+    "fixtures_are_synthetic": true
+  },
+  "validation": {
+    "unit_test_command": "python -m unittest discover -s tests -v",
+    "skill_directories": [
+      "skills/outreach-campaign-architect",
+      "skills/hyper-specific-dm",
+      "skills/linkedin-content-magnet"
+    ]
+  }
+}

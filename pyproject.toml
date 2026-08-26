@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-outreach-os"
+version = "0.2.0"
+description = "Human-first, evidence-backed campaign segmentation, outreach QA, and learning loops"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/vdnthtml/linkedin-yogesh"
+Repository = "https://github.com/vdnthtml/linkedin-yogesh"
+Documentation = "https://github.com/vdnthtml/linkedin-yogesh/tree/main/docs"
+
+[project.scripts]
+outreach-os = "linkedin_outreach_os.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

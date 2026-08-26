@@ -1,0 +1,11 @@
+{
+  "campaign_id": "agency-founders-pipeline-demo",
+  "profile_id": "p001",
+  "event": "positive_reply",
+  "occurred_at": "2026-08-26T12:30:00Z",
+  "segment_id": "agency_founder|pipeline|warm_signal",
+  "angle_id": "trigger_led-v1",
+  "message_version": "m1",
+  "prompt_version": "dm-1.0",
+  "channel": "linkedin"
+}

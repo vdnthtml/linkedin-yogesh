@@ -1,0 +1,23 @@
+{
+  "campaign_id": "synthetic-conversation-first-demo",
+  "first_touch_policy": "conversation_first",
+  "prospects": [
+    {
+      "profile_id": "p100",
+      "name": "Maya Example",
+      "recommended_angle_id": "maya-origin-v1",
+      "evidence": [
+        {"id": "ev-100", "type": "public_profile", "text": "Moved from enterprise operations into ownership of a local service business", "url": "https://example.com/maya/profile"},
+        {"id": "ev-101", "type": "recent_post", "text": "Shared a post about opening a second workshop", "url": "https://example.com/maya/post"},
+        {"id": "ev-102", "type": "company_page", "text": "The company explains its name as a combination of family names", "url": "https://example.com/maya/company"}
+      ],
+      "angles": [
+        {"angle_id": "maya-origin-v1", "family": "origin_story", "recommended": true, "message": "Maya\n\nenterprise ops to owning a local service shop is a pretty wild turn\n\nwhat made you actually do it?", "evidence_ids": ["ev-100"]},
+        {"angle_id": "maya-moment-v1", "family": "recent_moment", "recommended": false, "message": "saw the second workshop finally opened\n\ndid you outgrow the first one faster than expected?", "evidence_ids": ["ev-101"]},
+        {"angle_id": "maya-playful-v1", "family": "playful_detail", "recommended": false, "message": "just realized the company name combines the three family names\n\ndid everyone get veto power before it became permanent?", "evidence_ids": ["ev-102"]}
+      ],
+      "next_if_they_reply": "Respond to the reason or story Maya gives before asking a second question.",
+      "commercial_bridge_later": "Only if growth or response coverage comes up, ask how new inquiries are handled when the team is occupied."
+    }
+  ]
+}

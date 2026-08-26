@@ -1,0 +1,28 @@
+{
+  "dossiers": [
+    {
+      "profile_id": "p001",
+      "profile_url": "https://www.linkedin.com/in/ari-example/",
+      "researched_at": "2026-08-26T12:00:00Z",
+      "facts": [
+        {
+          "id": "ev-001",
+          "type": "recent_post",
+          "text": "Posted about shifting from referrals to predictable acquisition",
+          "url": "https://example.com/post/1",
+          "observed_at": "2026-08-25",
+          "confidence": "high",
+          "allowed_use": ["opener", "business_question"]
+        }
+      ],
+      "hypotheses": [
+        {
+          "text": "May be evaluating repeatable founder-led acquisition channels",
+          "basis_ids": ["ev-001"],
+          "confidence": "medium",
+          "must_phrase_as_question": true
+        }
+      ]
+    }
+  ]
+}

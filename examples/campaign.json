@@ -1,0 +1,24 @@
+{
+  "campaign_id": "agency-founders-pipeline-demo",
+  "name": "Agency founder pipeline demo",
+  "objective": "Start qualified conversations and book calls when fit is established",
+  "platform": "linkedin",
+  "first_touch_policy": "conversation_first",
+  "offer": {
+    "outcome": "Create a consistent LinkedIn conversation pipeline",
+    "mechanism": "Segmented profile research, content, lead magnets, and appointment-setting conversations",
+    "proof_inventory": []
+  },
+  "icp": {
+    "roles": ["Founder", "Agency Owner"],
+    "company_size": "2-50",
+    "problem": "Inconsistent qualified pipeline"
+  },
+  "exclusions": ["existing clients", "explicit opt-outs", "direct competitors"],
+  "problem_hypothesis": "The founder has expertise but lacks a repeatable LinkedIn conversation system",
+  "success_event": "call_booked",
+  "approval_owner": "cofounder",
+  "volume": 50,
+  "window": "14 days",
+  "stop_conditions": ["opt-out", "wrong ICP", "unsupported premise", "platform safety concern"]
+}

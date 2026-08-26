@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hyper-Specific DM"
+  short_description: "Write human-first, evidence-backed outreach conversations"
+  default_prompt: "Use $hyper-specific-dm to research this prospect, build three distinct conversational angles, and draft the strongest honest first touch."

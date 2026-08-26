@@ -1,0 +1,32 @@
+{
+  "bundles": [
+    {
+      "profile_id": "p001",
+      "motion": "warm_signal",
+      "intent_state": "neutral",
+      "angle_id": "trigger_led-v1",
+      "evidence": [
+        {
+          "id": "ev-001",
+          "type": "recent_post",
+          "text": "Posted about shifting from referrals to predictable acquisition",
+          "url": "https://example.com/post/1"
+        }
+      ],
+      "messages": [
+        {
+          "sequence": 1,
+          "purpose": "personalization",
+          "text": "ari, saw your point about moving beyond referral-only growth. pretty honest take",
+          "evidence_ids": ["ev-001"]
+        },
+        {
+          "sequence": 2,
+          "purpose": "business_question",
+          "text": "are you testing LinkedIn for predictable conversations rn?",
+          "evidence_ids": []
+        }
+      ]
+    }
+  ]
+}

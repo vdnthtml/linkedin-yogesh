@@ -1,0 +1,4 @@
+interface:
+  display_name: "Outreach Campaign Architect"
+  short_description: "Segment profiles and design human-first campaigns"
+  default_prompt: "Use $outreach-campaign-architect to segment these profiles, choose the first-touch policy, and create an evidence-backed angle portfolio before selecting campaign copy."

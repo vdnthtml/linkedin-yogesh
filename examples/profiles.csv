@@ -1,0 +1,4 @@
+profile_id,name,profile_url,company,role_cluster,problem_cluster,signal_type,icp_fit,trigger_strength,problem_alignment,proof_relevance,evidence_depth,warmth,disqualified,evidence_json
+p001,Ari Example,https://www.linkedin.com/in/ari-example/,Northstar,agency_founder,pipeline,comment,5,4,4,3,4,4,false,"[{""id"":""ev-001"",""type"":""recent_post"",""text"":""Posted about shifting from referrals to predictable acquisition"",""url"":""https://example.com/post/1"",""observed_at"":""2026-08-25"",""confidence"":""high""}]"
+p002,Sam Example,https://www.linkedin.com/in/sam-example/,Beacon,saas_founder,content,cold,4,2,3,2,1,0,false,[]
+p003,No Fit,https://www.linkedin.com/in/no-fit/,Other,student,career,cold,1,0,0,0,0,0,true,[]

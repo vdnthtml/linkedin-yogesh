@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Content Magnet"
+  short_description: "Build content and lead magnets that create pipeline"
+  default_prompt: "Use $linkedin-content-magnet to turn this expertise into a lead magnet and LinkedIn campaign."
