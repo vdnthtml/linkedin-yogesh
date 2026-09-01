@@ -27,6 +27,7 @@ The commercial objective still exists. It is stored separately and introduced on
 | `outreach-campaign-architect` | Campaign contract, motion classification, scoring, segmentation, research queues, angle portfolios, experiments, and approval gates |
 | `hyper-specific-dm` | Evidence ledger, three-angle generation, human-first opener selection, reply routing, commercial bridge, and message QA |
 | `linkedin-content-magnet` | Narrative hooks, human writing controls, lead magnets, giveaway packaging, and comment-to-DM bridges |
+| `sevensense-concise-dm` | SevenSense-specific, short problem-led LinkedIn messages and follow-ups that are easy to read and answer |
 | `outreach-os` CLI | Deterministic campaign initialization, dossier validation, message/portfolio validation, append-only outcomes, and learning reports |
 
 ## Architecture
@@ -91,12 +92,13 @@ The complete walkthrough is in [docs/QUICKSTART.md](docs/QUICKSTART.md).
 
 ## Use the Codex skills
 
-The three folders under [`skills/`](skills) are portable Codex skills. Link or copy them into your personal Codex skills directory:
+The folders under [`skills/`](skills) are portable Codex skills. Link or copy the ones you need into your personal Codex skills directory:
 
 ```bash
 ln -s "$PWD/skills/outreach-campaign-architect" "$HOME/.codex/skills/outreach-campaign-architect"
 ln -s "$PWD/skills/hyper-specific-dm" "$HOME/.codex/skills/hyper-specific-dm"
 ln -s "$PWD/skills/linkedin-content-magnet" "$HOME/.codex/skills/linkedin-content-magnet"
+ln -s "$PWD/skills/sevensense-concise-dm" "$HOME/.codex/skills/sevensense-concise-dm"
 ```
 
 Then ask Codex to:
@@ -104,6 +106,7 @@ Then ask Codex to:
 ```text
 Use $outreach-campaign-architect to segment these profiles and create the campaign contract.
 Use $hyper-specific-dm to build three distinct conversational angles for each eligible profile.
+Use $sevensense-concise-dm to turn verified SevenSense context into a short, clear LinkedIn DM or follow-up.
 Use $linkedin-content-magnet to design a lead magnet and its comment-to-DM bridge.
 ```
 
@@ -144,7 +147,7 @@ Warm signals, lead-magnet requests, referrals, reactivations, and active replies
 .
 ├── manifest.json                   # Machine-readable component and authority manifest
 ├── src/linkedin_outreach_os/       # Deterministic Python engine
-├── skills/                         # Three portable Codex skills
+├── skills/                         # Portable Codex skills, including SevenSense-specific DM guidance
 ├── examples/                       # Sanitized campaign, profile, dossier, message, and event fixtures
 ├── tests/                          # Unit and failure-mode tests
 ├── docs/

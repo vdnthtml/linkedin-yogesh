@@ -4,7 +4,7 @@
   "display_name": "LinkedIn Yogesh — Human-First Outreach Intelligence OS",
   "version": "0.2.0",
   "status": "draft_generation_and_decision_support",
-  "repository": "https://github.com/vdnthtml/linkedin-yogesh",
+  "repository": "https://github.com/jaypatil0812/linkedin-yogesh",
   "runtime": {
     "language": "python",
     "python": ">=3.10",
@@ -32,6 +32,12 @@
       "responsibility": "Human LinkedIn content, narrative hooks, lead magnets, giveaway packaging, and comment-to-DM bridges"
     },
     {
+      "id": "sevensense-concise-dm",
+      "type": "codex_skill",
+      "path": "skills/sevensense-concise-dm",
+      "responsibility": "Short, clear, problem-led SevenSense LinkedIn DMs and follow-ups grounded in verified evidence"
+    },
+    {
       "id": "outreach-os",
       "type": "python_cli",
       "path": "src/linkedin_outreach_os/cli.py",
@@ -45,6 +51,7 @@
     "research_dossier_validation",
     "conversation_first_angle_portfolios",
     "evidence_backed_message_validation",
+    "concise_problem_led_linkedin_copy",
     "reply_routing",
     "lead_magnet_and_content_systems",
     "append_only_outcome_logging",
@@ -103,7 +110,8 @@
     "skill_directories": [
       "skills/outreach-campaign-architect",
       "skills/hyper-specific-dm",
-      "skills/linkedin-content-magnet"
+      "skills/linkedin-content-magnet",
+      "skills/sevensense-concise-dm"
     ]
   }
 }
