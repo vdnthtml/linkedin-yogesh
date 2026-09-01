@@ -16,6 +16,35 @@ Choose the motion before writing. Do not force every prospect into the same mess
 
 Never disguise a direct offer as casual curiosity. If the message contains service language, proof, ROI, automation, a diagnosis, or a call ask, it is not conversation-first.
 
+## Default DM Style: Short, Clear, and Easy to Answer
+
+Every DM should be easy to understand in one quick read. Write as one person messaging another, not as a company presenting a case.
+
+- Use two or three short chunks. Keep sentences direct and plain-English.
+- Lead with one real detail or, for a follow-up, say plainly that you are following up.
+- Ask one specific question. Prefer concrete workflow language over broad labels such as “operational friction” or “bottleneck.”
+- Do not explain the whole reason for reaching out before asking the question. If SevenSense needs to be mentioned, use one short sentence.
+- Do not stack a personal observation, diagnosis, pitch, proof point, and meeting request in one message.
+- Do not use filler: “hope you’re well,” “I wanted to circle back,” “just checking in,” “I may have overcomplicated this,” or generic praise.
+- A follow-up must make the question clearer or add useful context. Never send a pure bump.
+- End with a low-pressure exit when appropriate: “If not, no worries at all.”
+
+### Default follow-up shape
+
+> **[Name] — quick follow-up.**
+>
+> **When [specific situation], does your team [specific manual action or decision]?**
+>
+> **If not, no worries at all.**
+
+### Example
+
+> Matthew — quick follow-up.
+>
+> When contractors come in with a half-defined spec, does your team spend much time going back and forth before it’s ready to quote?
+>
+> If not, no worries at all.
+
 ## Campaign Prerequisites
 
 Before drafting a batch, document:
@@ -54,7 +83,9 @@ Use this only when a prospect is a credible decision-maker or influencer and the
 
 ### Formula
 
-> **[Name] — [specific observation]. [Carefully framed operational consequence]. We build [specific AI system / workflow] at SevenSense [with one directly relevant proof, if supported]. Curious: is [specific workflow] something your team is actively working through, or is it already in a good place?**
+> **[Name] — [specific observation]. Does your team [specific workflow question]? We build [specific AI system] at SevenSense. [Optional, mechanism-matched proof.]**
+
+Use the product or proof sentence only when it helps the prospect understand why the question is relevant. If the question stands on its own, leave it out.
 
 ### Good language
 
@@ -106,6 +137,7 @@ Before sending, verify:
 - The pain is framed as a hypothesis, not a claim.
 - Any proof is accurate and mechanism-matched.
 - The language sounds spoken, specific, and non-templated.
+- It can be understood in one quick read, with no dense paragraph or unnecessary explanation.
 - The message is concise enough for LinkedIn and does not stack a pitch, proof, diagnosis, and meeting request.
 - The prospect has an easy way to say “not relevant,” “not now,” or correct the premise.
 
